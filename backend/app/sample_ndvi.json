@@ -116,5 +116,37 @@
       "ndvi": 0.393,
       "cloud_cover": 0.9
     }
+  ],
+  "bistrita": [
+    {
+      "date": "2026-09-14",
+      "ndvi": 0.731,
+      "cloud_cover": 20.4
+    },
+    {
+      "date": "2026-09-27",
+      "ndvi": 0.693,
+      "cloud_cover": 12.5
+    },
+    {
+      "date": "2026-10-02",
+      "ndvi": 0.715,
+      "cloud_cover": 8.7
+    },
+    {
+      "date": "2026-10-21",
+      "ndvi": 0.465,
+      "cloud_cover": 10.1
+    },
+    {
+      "date": "2026-11-08",
+      "ndvi": 0.456,
+      "cloud_cover": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "ndvi": 0.263,
+      "cloud_cover": 26.9
+    }
   ]
 }
